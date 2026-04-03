@@ -6,16 +6,16 @@ public class Program
 
     public static void Main(string[] args)
     {
-        ProductsMangement.AddProduct(new Product("laptop", "Electronics", 1200, 10));
-        ProductsMangement.AddProduct(new Product("Phone", "Electronics", 200, 25));
-        ProductsMangement.AddProduct(new Product("T-Shirt", "Clothing", 30, 100));
-        ProductsMangement.AddProduct(new Product("Jeans", "Clothing", 60, 50));
-        ProductsMangement.AddProduct(new Product("Chocolate", "Food", 5, 200));
-        ProductsMangement.AddProduct(new Product("Coffee Beans", "Food", 15, 80));
-        ProductsMangement.AddProduct(new Product("C# Book", "Books", 45, 30));
-        ProductsMangement.AddProduct(new Product("Novel", "Books", 20, 60));
-        ProductsMangement.AddProduct(new Product("HeadPhone", "Electronics", 150, 40));
-        ProductsMangement.AddProduct(new Product("Jacket", "Clothing", 120, 15));
+        // ProductsMangement.AddProduct(new Product("laptop", "Electronics", 1200, 10));
+        // ProductsMangement.AddProduct(new Product("Phone", "Electronics", 200, 25));
+        // ProductsMangement.AddProduct(new Product("T-Shirt", "Clothing", 30, 100));
+        // ProductsMangement.AddProduct(new Product("Jeans", "Clothing", 60, 50));
+        // ProductsMangement.AddProduct(new Product("Chocolate", "Food", 5, 200));
+        // ProductsMangement.AddProduct(new Product("Coffee Beans", "Food", 15, 80));
+        // ProductsMangement.AddProduct(new Product("C# Book", "Books", 45, 30));
+        // ProductsMangement.AddProduct(new Product("Novel", "Books", 20, 60));
+        // ProductsMangement.AddProduct(new Product("HeadPhone", "Electronics", 150, 40));
+        // ProductsMangement.AddProduct(new Product("Jacket", "Clothing", 120, 15));
 
 
 
@@ -66,12 +66,12 @@ public class Program
 
     
     
-        #region Predicate
+        // #region Predicate
 
-        var lowStock = ProductsMangement.FilterProducts(p=> p.Stock<20);
-        foreach(var p in lowStock)System.Console.WriteLine($"[Low Stock] {p.Name} : Only  {p.Stock} Left!");
+        // var lowStock = ProductsMangement.FilterProducts(p=> p.Stock<20);
+        // foreach(var p in lowStock)System.Console.WriteLine($"[Low Stock] {p.Name} : Only {p.Stock} Left!");
             
-        #endregion
+        // #endregion
     }
 
 
