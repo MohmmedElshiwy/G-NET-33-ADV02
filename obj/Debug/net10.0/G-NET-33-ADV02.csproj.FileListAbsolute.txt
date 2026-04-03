@@ -1,0 +1,14 @@
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/bin/Debug/net10.0/G-NET-33-ADV02
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/bin/Debug/net10.0/G-NET-33-ADV02.deps.json
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/bin/Debug/net10.0/G-NET-33-ADV02.runtimeconfig.json
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/bin/Debug/net10.0/G-NET-33-ADV02.dll
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/bin/Debug/net10.0/G-NET-33-ADV02.pdb
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.GeneratedMSBuildEditorConfig.editorconfig
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.AssemblyInfoInputs.cache
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.AssemblyInfo.cs
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.csproj.CoreCompileInputs.cache
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.dll
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/refint/G-NET-33-ADV02.dll
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.pdb
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/G-NET-33-ADV02.genruntimeconfig.cache
+/media/kiro/30B73C9174E8E338/BackEnd/Root/Assin/c-sharp/G-NET-33-ADV02/obj/Debug/net10.0/ref/G-NET-33-ADV02.dll
